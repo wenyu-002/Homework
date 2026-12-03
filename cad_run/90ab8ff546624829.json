@@ -1,0 +1,20 @@
+{
+  "id": "V20-C001",
+  "parent_cd": "CD10",
+  "reply_cd": "NONE",
+  "stance": "rebut",
+  "cd_relation": "attenuation",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "The sub has clearly changed from an [anti-authoritarian watchdog](https://www.reddit.com/r/conspiracy/comments/a3jwm4/just_a_reminder_bush_was_in_dallas_when_kennedy/) into an [anti-Semitic pro-Islam, pro-terror](https://www.reddit.com/r/conspiracy/comments/bsm4qa/be_wary_of_the_zionist_war_propaganda_being/) propaganda hub."
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "Not with all the \"Islam caused the war\" posts recently."
+    }
+  ],
+  "reason": "The reply targets the characterization of the forum as a propaganda hub. The parent assigns a sweeping label to the forum based on the cited material. The reply provides counterexamples to the claimed ideological direction and does not endorse the quoted claim about Islam."
+}

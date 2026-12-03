@@ -1,0 +1,20 @@
+{
+  "id": "V20-R004",
+  "parent_cd": "NONE",
+  "reply_cd": "NONE",
+  "stance": "no_stance",
+  "cd_relation": "no_clear_transition",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "What's the post that was incel-like?"
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "Read the board."
+    }
+  ],
+  "reason": "The reply addresses the request to identify a post by directing the questioner to the board. It neither supplies substantive information about the post nor takes a position on its characterization. The parent asks a question and the reply does not endorse the quoted characterization."
+}

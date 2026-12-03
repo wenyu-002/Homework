@@ -1,0 +1,24 @@
+{
+  "id": "V20-C010",
+  "parent_cd": "NONE",
+  "reply_cd": "CD06",
+  "stance": "nuanced",
+  "cd_relation": "emergence",
+  "parent_evidence": [
+    {
+      "unit_id": "P2",
+      "quote": "Off to r/all to find the 20 gilded post in politics about it"
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "After witnessing the crocodile tears she displayed during this incredibly cold, calculated stunt, I think it's safe to say AOC definitely belongs in Politics."
+    },
+    {
+      "unit_id": "C2",
+      "quote": "I cant tell if I'm more disgusted or impressed at her willingness to debase herself in order to score political points/validation from the \"human\" wet flecks of jizzum that make up her fanbase."
+    }
+  ],
+  "reason": "The reply offers a substantive interpretation of why the episode fits the Politics forum without confirming whether a gilded post exists. The parent states an intention to look for the post and does not assert a negative future outcome. The reply asserts calculated insincerity and a political motive without sufficient evidence in the passage."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "V20-R006",
+  "parent_cd": "CD02",
+  "reply_cd": "CD02",
+  "stance": "rebut",
+  "cd_relation": "continuation",
+  "parent_evidence": [
+    {
+      "unit_id": "P3",
+      "quote": "They are the same as the straight dudes who jack off to lesbian porn."
+    },
+    {
+      "unit_id": "P6",
+      "quote": "On that hellsite I've seen posts (granted this was a few years back) of the \"good Christian girls\" who like their yaoi uwu smut."
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C2",
+      "quote": "> They are the same as the straight dudes who jack off to lesbian porn."
+    },
+    {
+      "unit_id": "C3",
+      "quote": "I don't see very many of those acting self-righteous and getting defensive like yaoi/slash fangirls do."
+    }
+  ],
+  "reason": "The reply explicitly quotes the equivalence between the two groups and disputes it by contrasting their behavior. The parent draws a group equivalence in a passage grounded in selected posts. The reply rejects the equivalence but carries forward group-level generalization on the same comparison, treating defensiveness as characteristic of one side based on limited observations."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "V20-C005",
+  "parent_cd": "CD02",
+  "reply_cd": "NONE",
+  "stance": "agree",
+  "cd_relation": "attenuation",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "A leftist not understanding the difference between owning an inanimate object and a person."
+    },
+    {
+      "unit_id": "P2",
+      "quote": "They really haven't learned anything over the past 150 years, have they?"
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "I demand firearms be recognized as 3/5 of a person."
+    }
+  ],
+  "reason": "The parent extrapolates from one person to a group over 150 years. The reply provisionally reads as an absurd extension supporting the objection to equating property and people, without endorsing the extrapolation.",
+  "review_notes": {
+    "reply_cd": "?Firearms be recognized as 3/5 of a person? reads as an ironic proposal exposing the absurdity of the comparison. Without shared context it could be endorsing a broader evaluative claim whose target is unclear.",
+    "stance": "Treating firearms as a fraction of a person echoes the parent?s property-versus-person distinction. The satire could instead be directed at the parent?s own framing or historical analogy.",
+    "cd_relation": "The reply plays on the property-versus-person comparison without echoing ?haven?t learned anything over the past 150 years.? More context could show whether it tacitly endorses the group generalization."
+  }
+}

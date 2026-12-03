@@ -1,0 +1,41 @@
+{
+  "id": "V20-C006",
+  "parent_cd": "CD02|CD10",
+  "reply_cd": "NONE",
+  "stance": "rebut",
+  "cd_relation": "attenuation",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "I got banned there for explaining why nazism is not socialism."
+    },
+    {
+      "unit_id": "P2",
+      "quote": "Messaged the mods, got no response."
+    },
+    {
+      "unit_id": "P3",
+      "quote": "Chuds are very fragile creatures who can't accept facts."
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "I dunno why"
+    },
+    {
+      "unit_id": "C2",
+      "quote": ">Chapo Fag"
+    },
+    {
+      "unit_id": "C3",
+      "quote": "Ohhhh i see why"
+    }
+  ],
+  "reason": "The parent turns an account of a ban into a sweeping derogatory judgment about a group. The reply provisionally reads as offering a different explanation by pointing to a quoted fragment.",
+  "review_notes": {
+    "reply_cd": "The line beginning with ?>? appears quoted, and ?Ohhhh i see why? does not itself assert a group judgment. The original thread could show that the reply adopts the quoted insult rather than merely pointing to it.",
+    "stance": "The shift from ?I dunno why? to ?Ohhhh i see why? after the quote suggests an alternative explanation for the ban. It could instead be mock agreement or an aside if the quote has a different source.",
+    "cd_relation": "The visible reply focuses on a possible reason for the ban and does not carry forward ?fragile creatures who can?t accept facts.? If the reply endorses a quoted global label, its distortion status and the relationship could change."
+  }
+}

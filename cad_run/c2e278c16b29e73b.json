@@ -1,0 +1,28 @@
+{
+  "id": "V20-R005",
+  "parent_cd": "CD10",
+  "reply_cd": "NONE",
+  "stance": "no_stance",
+  "cd_relation": "attenuation",
+  "parent_evidence": [
+    {
+      "unit_id": "P2",
+      "quote": "The second was an actual borderline chris-chan type who ran a ceiling fan youtube channel and almost definitely got it from his parents"
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "Ceiling fan YouTube channel?"
+    },
+    {
+      "unit_id": "C2",
+      "quote": "Chris Chan like personality?"
+    },
+    {
+      "unit_id": "C3",
+      "quote": "Please elaborate."
+    }
+  ],
+  "reason": "The reply asks the parent to elaborate on the second person and repeats the comparison as a question. The parent classifies the person globally with a pejorative comparison on the basis of limited details. The reply neither endorses it nor adds a substantive claim."
+}

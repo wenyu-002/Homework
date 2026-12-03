@@ -1,0 +1,20 @@
+{
+  "id": "V20-R001",
+  "parent_cd": "NONE",
+  "reply_cd": "NONE",
+  "stance": "agree",
+  "cd_relation": "no_clear_transition",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "I see that too mine says 65"
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "And there are 65"
+    }
+  ],
+  "reason": "The reply confirms the count of 65 reported by the parent. Neither statement shows a listed distortion."
+}

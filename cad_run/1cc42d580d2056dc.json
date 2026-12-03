@@ -1,0 +1,36 @@
+{
+  "id": "V20-C002",
+  "parent_cd": "NONE",
+  "reply_cd": "NONE",
+  "stance": "rebut",
+  "cd_relation": "no_clear_transition",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "There are 3 genders."
+    },
+    {
+      "unit_id": "P2",
+      "quote": "Agender is non-binary by definition, being trans isn't a gender in itself, and being genderfluid?"
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "No, agender is being nothing while non-binary is being \"something else\""
+    },
+    {
+      "unit_id": "C2",
+      "quote": "I never said trans was a gender in itself, but a \"gender state\""
+    },
+    {
+      "unit_id": "C3",
+      "quote": "Genderfluid is a gender state that makes it so your gender can shift to different places between the 4 genders"
+    },
+    {
+      "unit_id": "C4",
+      "quote": "That's the only gender related things I recognise can exist"
+    }
+  ],
+  "reason": "The reply explicitly disagrees about how to categorize agender and supplies its own definitions. The passage contains a dispute over categories, not a demonstrated restriction to two extremes or another listed distortion."
+}
