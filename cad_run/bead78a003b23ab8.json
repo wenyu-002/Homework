@@ -1,0 +1,26 @@
+{
+  "id": "V20-R010",
+  "parent_cd": "NONE",
+  "reply_cd": "NONE",
+  "stance": "unclear",
+  "cd_relation": "no_clear_transition",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "And bussy"
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "Is this how radical centrism really looks like?"
+    }
+  ],
+  "reason": "The visible parent fragment and the reply question do not establish an endorsed distortion or a shared distorted judgment.",
+  "review_notes": {
+    "parent_cd": "The fragment ?And bussy? does not itself assert a judgment. The preceding text could show that it completes a distorted claim.",
+    "reply_cd": "The wording ?Is this how radical centrism really looks like?? is a question on its face, with no explicit distorted assertion. If rhetorical, it could carry a judgment about an unstated referent.",
+    "stance": "?Is this how? refers to something without identifying what ?this? means. The question could be neutral or mocking, and the visible parent fragment does not resolve that.",
+    "cd_relation": "The fragment and question show no identifiable distorted claim to carry forward. The missing preceding claim could establish a connection."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "V20-C007",
+  "parent_cd": "CD10",
+  "reply_cd": "CD06",
+  "stance": "agree",
+  "cd_relation": "transformation",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "What an idiot."
+    },
+    {
+      "unit_id": "P2",
+      "quote": "Please stay in touch with him so you can post updates here."
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "Rainy is really in his head man."
+    },
+    {
+      "unit_id": "C2",
+      "quote": "He gets a slight cough and apparently calls out of work for a week so he can go get that TCM and an IV in his arm at the hospital all week."
+    }
+  ],
+  "reason": "The reply supports the negative judgment of the same person by supplying a critical account. The parent uses a global insult, while the reply recasts the criticism as a claim about whom the person is mentally preoccupied with, something the stated behavior does not establish."
+}

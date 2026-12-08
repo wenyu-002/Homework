@@ -1,0 +1,24 @@
+{
+  "id": "V20-R003",
+  "parent_cd": "CD10",
+  "reply_cd": "NONE",
+  "stance": "nuanced",
+  "cd_relation": "attenuation",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "As I learned from this thread, it's because he sucks"
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "As Karen of the Elite Four would say, a real trainer would win with the Pokemon they like rather than chasing after the most powerful."
+    },
+    {
+      "unit_id": "C2",
+      "quote": "With the popularity of things like Nuzlockes, you'd think people would like self-imposed challenges like winning with cute but underpowered Pokemon."
+    }
+  ],
+  "reason": "The reply addresses the dismissal of a player by offering a criterion for skill and examples of self-imposed challenges. It does not settle whether the particular player is skilled. The parent reduces the player to a broad negative label. The reply uses a gaming example and a qualified suggestion without carrying over that label or expressing a listed distortion."
+}

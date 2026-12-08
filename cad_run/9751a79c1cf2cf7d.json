@@ -1,0 +1,30 @@
+{
+  "id": "V20-C008",
+  "parent_cd": "NONE",
+  "reply_cd": "CD10",
+  "stance": "agree",
+  "cd_relation": "emergence",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "[Gypsy slum in Slovakia."
+    },
+    {
+      "unit_id": "P2",
+      "quote": "In Polish but if your plumbing skills suck you can just look at the beautiful Roma architecture.](https://www.youtube.com/watch?v=o5-mAR7WQa0)"
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "You know it's bad when Poles can take the highground on you."
+    }
+  ],
+  "reason": "The parent describes a specific place. The reply takes up the negative depiction and treats Poles as a group whose being able to claim superiority is itself a sign of how bad the place is.",
+  "review_notes": {
+    "parent_cd": "?Slum in Slovakia? and ?beautiful Roma architecture? describe or comment on the depicted place. The unseen scene and tone could show that the apparent praise instead implies a broader derogatory judgment about Roma people.",
+    "reply_cd": "?You know it?s bad when Poles can take the highground? makes the negative judgment depend on an assumed low standing of a national group. It could instead be an in-group joke about the specific people or setting shown.",
+    "stance": "?You know it?s bad? aligns with the negative reading of ?slum.? If ?beautiful Roma architecture? was sincere, the reply might be opposing that assessment.",
+    "cd_relation": "The parent?s visible wording concerns a place, while the reply?s wording introduces an evaluative assumption about an entire group. If the parent?s irony already expresses a group label, the reply may be carrying forward a similar distortion."
+  }
+}

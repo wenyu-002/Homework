@@ -1,0 +1,32 @@
+{
+  "id": "V20-R002",
+  "parent_cd": "NONE",
+  "reply_cd": "NONE",
+  "stance": "nuanced",
+  "cd_relation": "no_clear_transition",
+  "parent_evidence": [
+    {
+      "unit_id": "P3",
+      "quote": "> this song"
+    },
+    {
+      "unit_id": "P4",
+      "quote": "What a terrible mix!"
+    },
+    {
+      "unit_id": "P5",
+      "quote": "It's 0430 here so I can't have the music too loud (I didn't go *full* native in the guo) and I can't hear the vocal over the bassline!"
+    },
+    {
+      "unit_id": "P6",
+      "quote": "As apropos of a man approaching 50, the posters held up with bluetak are long gone but I do have the Pink Floyd \"Back Catalogue\" *art* mounted on MDF hanging in the living room :D"
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "Putting on the wizard of oz , turning the sound down and cranking up dark side of the moon while as stoned as f?ck.."
+    }
+  ],
+  "reason": "The reply picks up the listening thread by describing a different way to pair the music with a film. It adds a substantive listening suggestion without settling the criticism of the mix. The parent gives a specific audibility problem, and the reply offers a setup without a listed distortion."
+}

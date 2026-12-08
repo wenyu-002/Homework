@@ -1,0 +1,20 @@
+{
+  "id": "V20-C009",
+  "parent_cd": "NONE",
+  "reply_cd": "CD10",
+  "stance": "agree",
+  "cd_relation": "emergence",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "Because you equate one being pure, and the other being trashy and with diseases"
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "With diseases and probably liberal brain syndrome"
+    }
+  ],
+  "reason": "The parent attributes the contrast in purity and disease to the person being addressed. It does not itself express a listed distortion about the groups in the target statement. The reply affirms the disease framing and adds a disparaging global label of its own."
+}

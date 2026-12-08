@@ -1,0 +1,28 @@
+{
+  "id": "V20-C003",
+  "parent_cd": "NONE",
+  "reply_cd": "NONE",
+  "stance": "nuanced",
+  "cd_relation": "no_clear_transition",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "So, is spastic considered hella offensive outside of the UK?"
+    },
+    {
+      "unit_id": "P3",
+      "quote": "Insanely awful to say."
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "I've only ever heard \"spaz\" used as a good-natured \"that kid has too much energy but in a kinda amusing way\"."
+    },
+    {
+      "unit_id": "C2",
+      "quote": "It's often not even meant as an insult at all and I had no idea it was considered offensive anywhere."
+    }
+  ],
+  "reason": "The reply contributes first-hand usage context to the question about offensiveness outside the UK without settling the broader question. The parent frames UK offensiveness as local context and the reply qualifies its observations. Neither expresses a listed distortion."
+}

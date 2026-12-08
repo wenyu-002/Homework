@@ -1,0 +1,28 @@
+{
+  "id": "V20-R007",
+  "parent_cd": "CD07",
+  "reply_cd": "CD07",
+  "stance": "agree",
+  "cd_relation": "continuation",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "10 more years, you will be 40 with nothing if you don't pick a direction."
+    },
+    {
+      "unit_id": "P2",
+      "quote": "Up to u really."
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "You're right."
+    },
+    {
+      "unit_id": "C2",
+      "quote": "I'm gonna have to go back to school and tough it out somehow."
+    }
+  ],
+  "reason": "The specific warning is that the person will have nothing at forty without choosing a direction. The parent asserts that negative future outcome with certainty despite supplying no basis. The reply explicitly accepts the warning before proposing a plan, carrying the unsupported prediction forward through endorsement."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "V20-C004",
+  "parent_cd": "CD10",
+  "reply_cd": "NONE",
+  "stance": "agree",
+  "cd_relation": "attenuation",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "Meh, I'd save rent by plowing a whale once a year..."
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "I definitely would."
+    },
+    {
+      "unit_id": "C2",
+      "quote": "Just think about Rainy while you plow the landlady's dry cunt."
+    }
+  ],
+  "reason": "The reply agrees to the rent-saving hypothetical. The parent uses a global derogatory comparison, while the reply imagines the act without expressly asserting that comparison.",
+  "review_notes": {
+    "parent_cd": "?Plowing a whale? substitutes a derogatory label for a person on the likely reading that the landlady is the referent. The phrase may instead be a deliberately absurd hypothetical; the shared context is missing.",
+    "reply_cd": "?I definitely would? accepts the proposed act, and the crude description in the next sentence focuses on the act and anatomy. It could also signal that the reply endorses the parent?s derogatory characterization as part of the same joke.",
+    "cd_relation": "The reply agrees to the scenario but does not repeat ?a whale? or make the same global judgment explicit. If its assent extends to that judgment, continuation is plausible."
+  }
+}

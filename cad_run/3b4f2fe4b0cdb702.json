@@ -1,0 +1,20 @@
+{
+  "id": "V20-R009",
+  "parent_cd": "NONE",
+  "reply_cd": "NONE",
+  "stance": "nuanced",
+  "cd_relation": "no_clear_transition",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "ya know if this was a bit more elaborate, it could rival that Navy Seals copypasta"
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "It's the horny ed edd n eddy copypasta replace straight with horny and that's the original."
+    }
+  ],
+  "reason": "The reply identifies an alleged source for the copypasta, adding material background without confirming or disputing the comparison to the Navy Seals copypasta. Neither the tentative comparison nor the source identification expresses a listed distortion."
+}

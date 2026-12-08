@@ -1,0 +1,28 @@
+{
+  "id": "V20-R008",
+  "parent_cd": "NONE",
+  "reply_cd": "NONE",
+  "stance": "no_stance",
+  "cd_relation": "no_clear_transition",
+  "parent_evidence": [
+    {
+      "unit_id": "P1",
+      "quote": "Alexa play \" ?????"
+    },
+    {
+      "unit_id": "P2",
+      "quote": "???"
+    },
+    {
+      "unit_id": "P3",
+      "quote": "???????\"."
+    }
+  ],
+  "reply_evidence": [
+    {
+      "unit_id": "C1",
+      "quote": "Alexa, play Mandir Wahin Banayenge"
+    }
+  ],
+  "reason": "The reply restates the song request in transliteration. The target is clear, but the restatement neither evaluates a judgment nor adds substantive context. Neither request expresses a distortion."
+}
